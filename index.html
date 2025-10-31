@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Text to Evan</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh; margin: 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-align: center; }
+        h1 { font-size: 2em; margin-bottom: 1em; }
+        p { font-size: 1.2em; margin-bottom: 2em; max-width: 80%; }
+        a { display: inline-block; padding: 1em 2em; background: #fff; color: #333; text-decoration: none; border-radius: 50px; font-size: 1.5em; font-weight: bold; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: transform 0.2s; }
+        a:hover { transform: scale(1.05); }
+        @media (max-width: 480px) { a { padding: 1.5em 3em; font-size: 1.8em; } }
+    </style>
+</head>
+<body>
+    <h1>Referred by Alex? Let's Chat</h1>
+    <p>One tap to message Evan about the passive income opportunity. Your draft's ready—name it and send.</p>
+    <a href="sms:+15109541357?body=Hey%2C%20my%20name%20is%20___%20and%20I%27m%20interested%20in%20more%20details%20on%20the%20%22passive%20income%20opportunity%2Fpartnership%22.%20I%20got%20referred%20by%20Alex.">Text Evan Now</a>
+    <script>
+        // Auto-trigger on load for iOS Safari (bends the rules—focuses button instantly)
+        window.onload = function() { 
+            if ('ontouchstart' in window) { 
+                document.querySelector('a').focus(); 
+                setTimeout(() => { document.querySelector('a').click(); }, 500); // Soft auto-click, but user confirms
+            }
+        };
+    </script>
+</body>
+</html>
